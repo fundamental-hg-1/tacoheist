@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6GP3KF7"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -12,13 +12,12 @@
   <meta name="theme-color" content="#090909">
   <meta name="description" content="Taco Heist at Westfield Collective, 750 E 181st St, Westfield, IN 46074. Mexico City street tacos, botanas, bowls, and house salsas. 100% gluten- and nut-free.">
   <title>Taco Heist | Westfield, IN</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/core.css">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="canonical" href="https://www.taco-heist.com/">
-  <meta property="og:site_name" content="Taco Heist">
-  <meta property="og:title" content="Taco Heist | Westfield, IN">
-  <meta property="og:url" content="https://www.taco-heist.com/">
-  <meta property="og:type" content="website">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -50,183 +49,222 @@
       ]
     }
   </script>
+  <link rel="canonical" href="https://www.taco-heist.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Taco Heist">
+  <meta property="og:title" content="Taco Heist | Westfield, IN">
+  <meta property="og:description" content="Taco Heist at Westfield Collective, 750 E 181st St, Westfield, IN 46074. Mexico City street tacos, botanas, bowls, and house salsas. 100% gluten- and nut-free.">
+  <meta property="og:url" content="https://www.taco-heist.com/">
+  <meta property="og:image" content="https://www.taco-heist.com/images/th_company_logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taco Heist | Westfield, IN">
+  <meta name="twitter:description" content="Taco Heist at Westfield Collective, 750 E 181st St, Westfield, IN 46074. Mexico City street tacos, botanas, bowls, and house salsas. 100% gluten- and nut-free.">
+  <meta name="twitter:image" content="https://www.taco-heist.com/images/th_company_logo.webp">
+  <script type="application/ld+json" id="seo-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Taco Heist",
+  "url": "https://www.taco-heist.com/",
+  "image": "https://www.taco-heist.com/images/th_company_logo.webp",
+  "telephone": "+1-317-648-5424",
+  "servesCuisine": "Mexican, Street Tacos, Gluten-Free",
+  "priceRange": ")",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "750 E 181st St",
+    "addressLocality": "Westfield",
+    "addressRegion": "IN",
+    "postalCode": "46074",
+    "addressCountry": "US"
+  },
+  "hasMenu": "https://www.taco-heist.com/#menu",
+  "potentialAction": {
+    "@type": "OrderAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://order.toasttab.com/online/taco-heist-westfield",
+      "actionPlatform": [
+        "http://schema.org/DesktopWebPlatform",
+        "http://schema.org/MobileWebPlatform"
+      ]
+    }
+  }
+}
+</script>
+  <script src="https://inkindscript.com/inkind.js" async></script>
 </head>
 <body>
 
-  <!-- NAVIGATION -->
   <header class="site-header">
-    <nav aria-label="Main Navigation">
-      <div class="brand">
-        <a href="/" aria-label="Taco Heist Home">
-          <img src="images/th_company_logo.webp" alt="Taco Heist">
-        </a>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand" aria-label="Taco Heist Home">
+        <img src="images/th_company_logo.webp" alt="Taco Heist">
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html#menu">Menu</a>
+        <a href="index.html#story">Story</a>
+        <a href="index.html#visit">Visit</a>
+        <a href="blog/index.html">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn btn-primary order-direct-link">Order Online</a>
       </div>
-      <div class="links">
-        <a href="#menu">MENU</a>
-        <a href="#story">STORY</a>
-        <a href="#visit">VISIT</a>
-        <a href="blog/index.html">BLOG</a>
-        <div class="order-cta-wrap order-cta-nav">
-          <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn btn-nav" aria-label="Order Online — Order via Toast">ORDER ONLINE</a>
-          <span class="order-cta-sub">Order via Toast</span>
-        </div>
-      </div>
-    </nav>
+    </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero" id="hero">
-    <div class="hero-content">
-      <span class="eyebrow">WESTFIELD COLLECTIVE</span>
-      <img src="images/th_company_logo_lg.webp" alt="Taco Heist Shield Logo" class="hero-shield">
-      <h1 class="eyebrow">TACO HEIST</h1>
-      <h2 class="hero-title">GUARD YOUR <br>TACOS.</h2>
-      <p class="hero-subtitle">Authentic Traditional Mexico City Street Tacos &amp; Botanas</p>
-      <div class="hero-badge-wrap">
-        <span class="hero-dietary-badge">&#9889; 100% GLUTEN-FREE &amp; NUT-FREE MENU</span>
-      </div>
-      <div class="actions">
-        <div class="order-cta-wrap">
-          <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Order Online — Order via Toast">ORDER ONLINE</a>
-          <span class="order-cta-sub">Order via Toast</span>
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="hero-display"><span class="accent">Taco Heist</span> Street Tacos</h1>
+          <span class="eyebrow">Westfield Collective &bull; Westfield, IN</span>
+          <h2 class="hero-display">Guard Your <span class="accent">Tacos.</span></h2>
+          <p class="lead">Authentic traditional Mexico City street tacos, botanas, bowls, and house-made salsas inside Westfield Collective—just one mile south of Droplight Grand Park.</p>
+          <div class="hero-badges">
+          <span class="badge">Westfield Collective</span>
+          <span class="badge badge-accent">100% GF &amp; Nut-Free</span>
         </div>
-        <a href="#menu" class="btn btn-outline">EXPLORE THE MENU</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- MENU SECTION -->
-  <section class="wrap menu-section" id="menu">
-    <div class="center menu-header">
-      <div class="eyebrow">The goods</div>
-      <h2>THE MENU</h2>
-      <p class="intro">Made with care, loaded with flavor. Our street tacos are served on warm double corn tortillas with diced white onion, cilantro, lime, and your choice of house salsa.</p>
-      <span class="pill">&#9889; ALL TACO HEIST ITEMS ARE GLUTEN-FREE &amp; NUT-FREE</span>
-    </div>
-
-    <!-- Sticky Category Filter Strip populated dynamically via js/main.js -->
-    <div class="filters" id="menu-filters" role="tablist" aria-label="Menu Categories"></div>
-
-    <!-- Dynamic Menu Container populated via js/main.js -->
-    <div id="menu-container" class="menu-grid" aria-live="polite"></div>
-
-    <div class="menu-cta-bar center">
-      <div class="order-cta-wrap">
-        <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Order Online — Order via Toast">ORDER ONLINE</a>
-        <span class="order-cta-sub">Order via Toast</span>
-      </div>
-    </div>
-
-    <p class="small center menu-disclaimer">Menu and pricing are subject to change. Please tell our team about allergies before ordering.</p>
-  </section>
-
-  <!-- STORY SECTION -->
-  <section id="story" class="story-section">
-    <div class="story-container">
-      <div class="story-mark-col">
-        <div class="story-mark" aria-hidden="true">
-          <span>TH</span>
+          <div class="hero-ctas">
+            <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn btn-primary order-direct-link">Order via Toast</a>
+            <a href="#menu" class="btn btn-outline">Explore Menu</a>
+          </div>
+          <p class="hero-subnote">Warm double corn tortillas &bull; Scratch salsas made daily</p>
+        </div>
+        <div class="hero-showcase">
+          <img src="images/storefront.jpg" alt="Taco Heist storefront at Westfield Collective in Westfield, IN" class="photo" loading="eager">
+          <span class="showcase-caption">Westfield Collective &bull; 750 E 181st St</span>
         </div>
       </div>
-      <div class="story-content">
-        <span class="eyebrow story-eyebrow">OUR STORY</span>
-        <h2>SIMPLE INGREDIENTS. AUTHENTIC TACOS.<br><em>DANGEROUSLY GOOD.</em></h2>
-        <p>Taco Heist started with a simple idea: <strong>make the kind of tacos we want to eat.</strong></p>
-        <p>As a family-owned business, we set out to stay true to what makes Mexican street tacos so good in the first place&mdash;simple ingredients, authentic flavors, and food made with care.</p>
-        <p>For us, that means making as much as possible in-house. We marinate our meats, make our sauces and salsas from scratch, and prepare our accompaniments fresh. Every ingredient has a purpose, because we&rsquo;d rather do a few things exceptionally well than overcomplicate something that&rsquo;s already great.</p>
-        <p>No shortcuts. No unnecessary extras. Just warm tortillas, perfectly seasoned meats, fresh toppings, and house-made sauces you&rsquo;ll still be thinking about long after the last bite.</p>
-        <p>So, why <strong>Taco Heist</strong>?</p>
-        <p>Because when tacos are this good, somebody&rsquo;s bound to try to steal one.</p>
-        <p class="story-signoff">Guard your tacos. Trust no one.</p>
-      </div>
+    </section>
+
+    <div class="brand-strip" aria-hidden="true">
+      <span>&#9889; 100% Gluten-Free &amp; Nut-Free Menu</span>
+      <span>&#9733; Mexico City Street Tacos</span>
+      <span>&#9733; Scratch Salsas &amp; Botanas</span>
     </div>
-  </section>
 
-  <!-- VISIT & CONTACT SECTION -->
-  <section class="visit-section" id="visit">
-    <div class="visit-inner">
-      <div class="center visit-header">
-        <div class="eyebrow">Come see us</div>
-        <h2>VISIT &amp; CONTACT</h2>
-        <p class="intro">Located inside Westfield Collective, 1 mile south of the Droplight Grand Park Sports Campus.</p>
+    <section id="menu" class="section">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="eyebrow">The Goods</span>
+          <h2>The <span class="accent">Menu</span></h2>
+          <p>Street tacos served on warm double corn tortillas with diced white onion, cilantro, lime, and your choice of house salsa. All items are 100% gluten-free and nut-free.</p>
+        </div>
+        <div class="filters" id="menu-filters" role="tablist" aria-label="Menu Categories"></div>
+        <div class="menu-grid" id="menu-container" aria-live="polite"></div>
+        <p class="menu-note">Menu and pricing are subject to change. All Taco Heist items are gluten-free and nut-free—please inform our team of any allergies before ordering.</p>
       </div>
+    </section>
 
-      <div class="visit-grid">
-        <!-- Column 1: Location -->
-        <div class="visit-card">
-          <h3>LOCATION / ADDRESS</h3>
-          <p>750 E 181st St,<br>Westfield, IN 46074<br><br>Located inside Westfield Collective, 1 mile south of the Droplight Grand Park Sports Campus.</p>
+    <section id="story" class="section section-alt">
+      <div class="wrap story-grid">
+        <div class="story-badge-card">
+          <div class="story-monogram">TH</div>
+          <div class="story-est">&bull; Est. 2026 &bull;</div>
         </div>
-
-        <!-- Column 2: Hours -->
-        <div class="visit-card">
-          <h3>HOURS OF OPERATION</h3>
-          <ul class="hours-list">
-            <li><span><strong>Mon &ndash; Thu</strong></span><span>11:00 AM &ndash; 9:00 PM</span></li>
-            <li><span><strong>Fri</strong></span><span>11:00 AM &ndash; 10:00 PM</span></li>
-            <li><span><strong>Sat</strong></span><span>10:00 AM &ndash; 10:00 PM</span></li>
-            <li><span><strong>Sun</strong></span><span>10:00 AM &ndash; 9:00 PM</span></li>
-          </ul>
+        <div class="story-copy">
+          <span class="eyebrow">Our Story</span>
+          <h2>Simple Ingredients. <span class="accent">Dangerously Good.</span></h2>
+          <p><strong>Taco Heist</strong> started with a simple idea: make the kind of authentic Mexico City street tacos we want to eat.</p>
+          <p>We marinate our meats in-house, simmer our sauces and salsas from scratch, and prepare every accompaniment fresh. No shortcuts and no unnecessary extras—just warm double corn tortillas, seasoned meats, and bold house salsas.</p>
+          <p>Why <strong>Taco Heist</strong>? Because when tacos are this good, somebody&rsquo;s bound to try to steal one.</p>
+          <p class="story-signoff">Guard Your Tacos. Trust No One.</p>
         </div>
+      </div>
+    </section>
 
-        <!-- Column 3: Contact & Inquiries -->
-        <div class="visit-card">
-          <h3>CONTACT, VENUE &amp; CATERING</h3>
-          <p>
-            <strong>Phone:</strong> <a href="tel:+13176485424" class="contact-link">+1 (317) 648-5424</a><br>
-            <strong>Email:</strong> <a href="mailto:inquiry@fundamental-hg.com" class="contact-link">inquiry@fundamental-hg.com</a>
-          </p>
-          <div class="visit-card-cta">
-            <div class="order-cta-wrap order-cta-full">
-              <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Order Online — Order via Toast">ORDER ONLINE</a>
-              <span class="order-cta-sub">Order via Toast</span>
-            </div>
+    <section class="section">
+      <div class="wrap">
+        <div class="order-banner">
+          <div>
+            <span class="eyebrow">Ready to Eat?</span>
+            <h2>Order Online for <span class="accent">Pickup</span></h2>
+            <p>Skip the line and order ahead through Toast—authentic street tacos, bowls, and botanas made fresh inside Westfield Collective.</p>
+          </div>
+          <div class="order-banner-cta">
+            <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="btn btn-primary order-direct-link">Order via Toast &rarr;</a>
+            <span class="hero-subnote">Direct Toast checkout &bull; 100% Gluten- &amp; Nut-Free</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CLEAN & CENTERED FOOTER -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a href="#hero" class="footer-brand" aria-label="Taco Heist Home">
-        <img src="images/th_company_logo.webp" alt="Taco Heist Logo">
-      </a>
-      <p class="footer-tagline">GUARD YOUR TACOS.</p>
-
-      <nav class="footer-links" aria-label="Footer Navigation">
-        <a href="#menu">MENU</a>
-        <a href="#story">STORY</a>
-        <a href="#visit">VISIT</a>
-        <a href="blog/index.html">BLOG</a>
-        <div class="order-cta-wrap order-cta-footer">
-          <a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="footer-order-link" aria-label="Order Online — Order via Toast">ORDER ONLINE</a>
-          <span class="order-cta-sub">Order via Toast</span>
+    <section id="visit" class="section section-alt">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="eyebrow">Come See Us</span>
+          <h2>Visit &amp; <span class="accent">Contact</span></h2>
+          <p>Located inside Westfield Collective, 1 mile south of the Droplight Grand Park Sports Campus.</p>
         </div>
-      </nav>
-
-      <div class="sibling-concepts">
-        <span class="concepts-label">Explore our other concepts:</span>
-        <a href="https://www.pisocietypizza.com" target="_blank" rel="noopener noreferrer" class="concept-link" title="Pi Society Pizza (Westfield, IN)">Pi Society Pizza (Westfield, IN)</a>
-        <a href="https://www.smashngrab-burgers.com" target="_blank" rel="noopener noreferrer" class="concept-link" title="Smash &amp; Grab Burgers (Westfield, IN)">Smash &amp; Grab Burgers (Westfield, IN)</a>
-        <a href="https://www.bowloutrn.com" target="_blank" rel="noopener noreferrer" class="concept-link" title="Bowl Out Rice and Noodles (Liberty Township, OH)">Bowl Out Rice and Noodles (Liberty Township, OH)</a>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Location &amp; Address</h3>
+            <p><strong>750 E 181st St</strong><br>Westfield, IN 46074</p>
+            <p>Located inside Westfield Collective.</p>
+          </div>
+          <div class="visit-card">
+            <h3>Hours of Operation</h3>
+            <ul class="hours-list">
+              <li><strong>Mon &ndash; Thu</strong><span>11:00 AM &ndash; 9:00 PM</span></li>
+              <li><strong>Fri</strong><span>11:00 AM &ndash; 10:00 PM</span></li>
+              <li><strong>Sat</strong><span>10:00 AM &ndash; 10:00 PM</span></li>
+              <li><strong>Sun</strong><span>10:00 AM &ndash; 9:00 PM</span></li>
+            </ul>
+          </div>
+          <div class="visit-card">
+            <h3>Contact &amp; Catering</h3>
+            <p><strong>Phone:</strong> <a href="tel:+13176485424" class="contact-link">+1 (317) 648-5424</a></p>
+            <p><strong>Email:</strong> <a href="mailto:inquiry@fundamental-hg.com" class="contact-link">inquiry@fundamental-hg.com</a></p>
+          </div>
+        </div>
       </div>
+    </section>
+  </main>
 
-      <div class="legal-links">
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Service</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Taco Heist</h4>
+          <p>Westfield Collective &bull; 750 E 181st St, Westfield, IN 46074</p>
+          <p><a href="tel:+13176485424">(317) 648-5424</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Full Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#visit">Location &amp; Hours</a></li>
+            <li><a href="blog/index.html">Local Blog &amp; Events</a></li>
+            <li><a href="https://order.toasttab.com/online/taco-heist-westfield" target="_blank" rel="noopener noreferrer" class="order-direct-link">Order Online</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Sister Concepts</h4>
+          <ul class="footer-links">
+            <li><a href="https://pisocietypizza.com" target="_blank" rel="noopener noreferrer">PI Society Pizza (Westfield, IN)</a></li>
+            <li><a href="https://smashngrab-burgers.com" target="_blank" rel="noopener noreferrer">Smash &amp; Grab Burgers (Westfield, IN)</a></li>
+            <li><a href="https://bowloutrn.com" target="_blank" rel="noopener noreferrer">Bowl Out Rice &amp; Noodles (Liberty Twp, OH)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Fundamental Hospitality</h4>
+          <p>Chef-driven fast-casual concepts built for game days, tournaments, and neighborhood dining.</p>
+        </div>
       </div>
-
       <div class="footer-bottom">
         <span>&copy; <span id="year">2026</span> Taco Heist &bull; Fundamental Hospitality Group. All rights reserved.</span>
-        <span>100% Gluten-Free &amp; Nut-Free Menu.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- SCRIPTS -->
   <script defer src="js/menu-data.js"></script>
-  <script defer src="js/main.js"></script>
+  <script src="js/site-config.js"></script>
+  <script src="js/core.js"></script>
 </body>
 </html>

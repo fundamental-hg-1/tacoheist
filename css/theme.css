@@ -1,0 +1,115 @@
+/* ==========================================================================
+   TACO HEIST — BRAND THEME & VISUAL FLARE (theme.css)
+   Palette: Midnight Vault Obsidian (#09090c), Solid Vault Slate Hero (#151922),
+            Goldenrod-100 (#ffc34f) & Heist Amber (#e5a62c)
+   ========================================================================== */
+:root {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Raw Palette Reference Tokens */
+  --obsidian-100: #09090c;
+  --obsidian-200: #050507;
+  --slate-100: #131318;
+  --slate-200: #1b1b22;
+  --vault-hero: #151922;
+  --goldenrod-100: #ffc34f;
+  --goldenrod-200: #e5a62c;
+  --alabaster-100: #f8fafc;
+  --silver-100: #b8bec9;
+  --silver-200: #dde2eb;
+
+  /* Core Architecture Semantic Tokens */
+  --brand-primary: var(--goldenrod-100);
+  --brand-primary-hover: var(--goldenrod-200);
+  --brand-secondary: var(--goldenrod-100);
+  --text-on-brand: #09090c;
+
+  --bg-page: var(--obsidian-100);
+  --bg-header: rgba(9, 9, 12, 0.93);
+  --bg-hero: var(--vault-hero);
+  --bg-surface: var(--slate-100);
+  --bg-surface-alt: var(--slate-200);
+  --bg-footer: var(--obsidian-200);
+
+  --text-main: var(--alabaster-100);
+  --text-muted: var(--silver-100);
+  --text-footer: var(--silver-200);
+
+  --border-subtle: rgba(255, 195, 79, 0.22);
+  --border-strong: rgba(255, 195, 79, 0.50);
+  --shadow-card: 0 14px 34px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 195, 79, 0.14);
+}
+
+/* Solid Hero Backdrop (No Gradient) */
+.hero,
+.wrap-hero {
+  background: var(--bg-hero);
+  background-image: none;
+}
+
+.hero h1 .accent,
+.wrap-hero h1 .accent {
+  color: var(--goldenrod-100);
+}
+
+.site-header {
+  border-bottom: 2px solid rgba(255, 195, 79, 0.45);
+}
+
+.hero-badges .badge,
+.hero-badges .badge:not(.badge-accent) {
+  background: rgba(19, 19, 24, 0.88);
+  border-color: rgba(255, 195, 79, 0.50);
+  color: var(--goldenrod-100);
+}
+
+.brand-strip .accent,
+.brand-strip strong {
+  color: var(--goldenrod-100);
+}
+
+.eyebrow,
+.section-eyebrow,
+.blog-eyebrow {
+  color: var(--goldenrod-100);
+  border-color: rgba(255, 195, 79, 0.34);
+}
+
+.hero-showcase {
+  border-color: rgba(255, 195, 79, 0.40);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.62);
+}
+
+.menu-card,
+.menu-category-group.panel,
+.visit-card,
+.card,
+.dispatch-card {
+  border-top: 3px solid var(--goldenrod-100);
+}
+
+.story-monogram {
+  background: linear-gradient(135deg, #ffc34f 0%, #f8fafc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+  background: var(--goldenrod-100);
+  color: #09090c;
+  box-shadow: 0 8px 24px rgba(255, 195, 79, 0.30);
+}
+
+.btn-primary:hover {
+  background: var(--goldenrod-200);
+  color: #09090c;
+}
+
+/* Distinct .badge-accent (Tinted Ghost-Gold pill vs. Solid Goldenrod .btn-primary) */
+.badge-accent,
+.hero-badges .badge.badge-accent {
+  background: rgba(255, 195, 79, 0.14);
+  border: 1px solid #ffc34f;
+  color: #ffc34f;
+}

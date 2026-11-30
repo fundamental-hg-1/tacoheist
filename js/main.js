@@ -105,9 +105,9 @@ document.addEventListener("DOMContentLoaded", () => {
       panel.dataset.categoryIndex = catIndex;
 
       let html = `
-        <div class="panel-header">
+        <div class="panel-header menu-card-header">
           <h3>${escapeHtml(cat.category)}</h3>
-          ${cat.price ? `<span class="cat-price">${escapeHtml(cat.price)}</span>` : ""}
+          ${cat.price ? `<span class="cat-price menu-price">${escapeHtml(cat.price)}</span>` : ""}
         </div>
       `;
 
@@ -120,9 +120,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (isSalsa) {
           html += `
             <div class="item salsa-item">
-              <div class="item-top">
-                <span class="item-title">${escapeHtml(item.name)}</span>
-                ${item.price ? `<span class="salsa-badge">${escapeHtml(item.price)}</span>` : ""}
+              <div class="menu-card-header"><span class="item-title">${escapeHtml(item.name)}</span>
+                ${item.price ? `<span class="salsa-badge menu-price">${escapeHtml(item.price)}</span>` : ""}
               </div>
               ${item.description ? `<p class="desc">${formatMultiline(item.description)}</p>` : ""}
             </div>
@@ -130,9 +129,8 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (isBowl) {
           html += `
             <div class="item bowl-item">
-              <div class="item-top">
-                <span class="item-title">${escapeHtml(item.name)}</span>
-                ${item.price ? `<span class="bowl-tag">${escapeHtml(item.price)}</span>` : ""}
+              <div class="menu-card-header"><span class="item-title">${escapeHtml(item.name)}</span>
+                ${item.price ? `<span class="bowl-tag menu-price">${escapeHtml(item.price)}</span>` : ""}
               </div>
               ${item.description ? `<p class="desc">${formatMultiline(item.description)}</p>` : ""}
             </div>
@@ -140,9 +138,8 @@ document.addEventListener("DOMContentLoaded", () => {
         } else {
           html += `
             <div class="item">
-              <div class="item-top">
-                <span class="item-title">${escapeHtml(item.name)}</span>
-                <span class="price">${escapeHtml(item.price || "")}</span>
+              <div class="menu-card-header"><span class="item-title">${escapeHtml(item.name)}</span>
+                <span class="menu-price">${escapeHtml(item.price || "")}</span>
               </div>
               ${item.description ? `<p class="desc">${formatMultiline(item.description)}</p>` : ""}
             </div>
