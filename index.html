@@ -18,37 +18,190 @@
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/core.css">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://www.taco-heist.com/#website",
+      "name": "Taco Heist",
+      "alternateName": "Taco Heist: Guard Your Tacos!",
+      "url": "https://www.taco-heist.com/",
+      "publisher": {
+        "@id": "https://www.taco-heist.com/#restaurant"
+      }
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://www.taco-heist.com/#restaurant",
+      "name": "Taco Heist",
+      "description": "100% gluten-free and nut-free authentic traditional Mexico City street tacos, botanas, bowls, and house-made salsas located inside the Westfield Collective, just one mile south of the Droplight Grand Park Sports Campus.",
+      "url": "https://www.taco-heist.com/",
+      "logo": "https://www.taco-heist.com/images/th_company_logo_lg.png",
+      "image": [
+        "https://www.taco-heist.com/images/th_company_logo_lg.png"
+      ],
+      "telephone": "+1-317-648-5424",
+      "email": "inquiry@fundamental-hg.com",
+      "priceRange": "$$",
+      "servesCuisine": [
+        "Mexican",
+        "Street Tacos",
+        "Tacos",
+        "Gluten-Free"
+      ],
+      "suitableForDiet": [
+        "https://schema.org/GlutenFreeDiet"
+      ],
+      "acceptsReservations": "False",
+      "hasMenu": "https://order.toasttab.com/online/taco-heist-westfield",
+      "amenityFeature": [
         {
-          "@type": "WebSite",
-          "@id": "https://www.taco-heist.com/#website",
-          "name": "Taco Heist",
-          "alternateName": "Taco Heist: Guard Your Tacos!",
-          "url": "https://www.taco-heist.com/"
+          "@type": "LocationFeatureSpecification",
+          "name": "100% Gluten-Free Menu",
+          "value": true
         },
         {
-          "@type": "Restaurant",
-          "@id": "https://www.taco-heist.com/#restaurant",
-          "name": "Taco Heist",
-          "description": "Authentic traditional Mexico City street tacos, botanas, bowls, and house-made salsas located inside the Westfield Collective, just one mile south of the Droplight Grand Park Sports Campus.",
-          "url": "https://www.taco-heist.com/",
-          "telephone": "+1-317-648-5424",
-          "servesCuisine": "Mexican",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "750 E 181st St",
-            "addressLocality": "Westfield",
-            "addressRegion": "IN",
-            "postalCode": "46074",
-            "addressCountry": "US"
-          }
+          "@type": "LocationFeatureSpecification",
+          "name": "100% Nut-Free Menu",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dine-in food hall seating",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Takeout",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Delivery",
+          "value": true
         }
-      ]
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "750 E 181st St",
+        "addressLocality": "Westfield",
+        "addressRegion": "IN",
+        "postalCode": "46074",
+        "addressCountry": "US"
+      },
+      "containedInPlace": {
+        "@type": "FoodEstablishment",
+        "name": "Westfield Collective",
+        "url": "https://www.westfield-collective.com/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "750 E 181st St",
+          "addressLocality": "Westfield",
+          "addressRegion": "IN",
+          "postalCode": "46074",
+          "addressCountry": "US"
+        }
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.0468,
+        "longitude": -86.1158
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Westfield"
+        },
+        {
+          "@type": "City",
+          "name": "Carmel"
+        },
+        {
+          "@type": "City",
+          "name": "Noblesville"
+        },
+        {
+          "@type": "City",
+          "name": "Zionsville"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "11:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "11:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "10:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ],
+      "potentialAction": [
+        {
+          "@type": "OrderAction",
+          "name": "Order Pickup or Delivery via Toast",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://order.toasttab.com/online/taco-heist-westfield",
+            "inLanguage": "en-US",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          },
+          "deliveryMethod": [
+            "http://purl.org/goodrelations/v1#DeliveryModePickUp",
+            "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
+          ]
+        },
+        {
+          "@type": "OrderAction",
+          "name": "Order via DoorDash",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.doordash.com/store/taco-heist-westfield-53048885/",
+            "inLanguage": "en-US",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          },
+          "deliveryMethod": [
+            "http://purl.org/goodrelations/v1#DeliveryModePickUp",
+            "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
+          ]
+        }
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Fundamental Hospitality Group"
+      }
     }
-  </script>
+  ]
+}
+</script>
   <link rel="canonical" href="https://www.taco-heist.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Taco Heist">
